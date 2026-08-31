@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Velora Rentals - Booking</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+
+<body class="bg-gray-100 text-gray-900">
+
+
+    <!-- NAVBAR  -->
+
+    <nav class="bg-gray-950 text-white sticky top-0 z-50 shadow-xl">
+
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+            <!-- Logo -->
+
+            <a href="home.html"
+                class="text-2xl md:text-3xl font-extrabold text-yellow-400
+                hover:text-yellow-300 transition">
+
+                Velora Rentals 🚗
+
+            </a>
+
+
+            <!-- Desktop Menu -->
+
+            <div class="hidden md:flex items-center gap-8">
+
+                <a href="home.html"
+                    class="hover:text-yellow-400 transition">
+
+                    Home
+
+                </a>
+
+
+                <a href="cars.html"
+                    class="hover:text-yellow-400 transition">
+
+                    Cars
+
+                </a>
+
+
+                <a href="booking.html"
+                    class=" text-2xl md:text-xl text-yellow-400 font-semibold hover:text-yellow-300 transition">
+
+                    Booking
+
+                </a>
+
+
+                <a href="contact.html"
+                    class="hover:text-yellow-400 transition">
+
+                    Contact
+
+                </a>
+
+            </div>
+
+
+            <!-- Desktop Book Button -->
+
+            <div class="hidden md:block">
+
+                <a href="booking.html"
+                    class="bg-yellow-400 text-black px-5 py-2.5
+                    rounded-full font-bold
+                    hover:bg-yellow-300
+                    hover:scale-105
+                    transition duration-300">
+
+                    Book Now 🚘
+
+                </a>
+
+            </div>
+
+
+            <!-- Mobile Menu Button -->
+
+            <button id="menu-btn"
+                class="md:hidden text-white focus:outline-none">
+
+                <svg class="w-8 h-8"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24">
+
+                    <path stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M4 6h16M4 12h16M4 18h16">
+
+                    </path>
+
+                </svg>
+
+            </button>
+
+        </div>
+
+
+        <!-- Mobile Menu -->
+
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-gray-900 px-6 py-4
+            flex flex-col gap-4 border-t border-gray-800">
+
+            <a href="home.html"
+                class="hover:text-yellow-400">
+
+                Home
+
+            </a>
+
+
+            <a href="cars.html"
+                class="hover:text-yellow-400">
+
+                Cars
+
+            </a>
+
+
+            <a href="booking.html"
+                class="text-yellow-400 font-semibold">
+
+                Booking
+
+            </a>
+
+
+            <a href="contact.html"
+                class="hover:text-yellow-400">
+
+                Contact
+
+            </a>
+
+
+            <a href="booking.html"
+                class="bg-yellow-400 text-black px-5 py-2
+                rounded-full font-bold text-center mt-2
+                hover:bg-yellow-300">
+
+                Book Now 🚘
+
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!--  PAGE HEADER -->
+
+    <header
+        class="bg-gradient-to-br from-gray-950 via-blue-950 to-purple-950
+        text-white">
+
+        <div class="max-w-7xl mx-auto px-6 py-16 text-center">
+
+            <p class="text-yellow-400 font-semibold">
+
+                EASY & FAST BOOKING
+
+            </p>
+
+
+            <h1 class="text-4xl md:text-6xl font-black mt-3">
+
+                Complete Your Booking 🚗
+
+            </h1>
+
+
+            <p class="text-gray-300 mt-4 max-w-2xl mx-auto">
+
+                Select your car, choose your services and calculate your
+                rental bill easily.
+
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!--SPECIAL OFFERS -->
+
+    <section class="max-w-7xl mx-auto px-6 py-12">
+
+        <div class="text-center mb-10">
+
+            <p class="text-blue-600 font-bold">
+                SAVE MORE
+            </p>
+
+            <h2 class="text-3xl md:text-4xl font-bold mt-2">
+
+                Special Offers 🎁
+
+            </h2>
+
+            <p class="text-gray-600 mt-3">
+
+                Enjoy great deals when you book with Velora Rentals.
+
+            </p>
+
+        </div>
+
+
+        <div class="grid md:grid-cols-3 gap-6">
+
+
+            <!-- OFFER 1 -->
+
+            <article
+                class="bg-white rounded-2xl shadow-lg p-7
+                border-t-4 border-yellow-400
+                hover:-translate-y-2
+                hover:shadow-2xl
+                transition duration-300">
+
+                <div class="text-4xl">
+                    🎉
+                </div>
+
+
+                <h3 class="text-xl font-bold mt-4">
+
+                    Weekend Offer
+
+                </h3>
+
+
+                <p class="text-gray-600 mt-2">
+
+                    Get 15% discount on weekend bookings.
+
+                </p>
+
+
+                <span
+                    class="inline-block mt-4 bg-yellow-100
+                    text-yellow-800 px-4 py-2 rounded-full
+                    font-semibold">
+
+                    15% OFF
+
+                </span>
+
+            </article>
+
+
+            <!-- OFFER 2 -->
+
+            <article
+                class="bg-white rounded-2xl shadow-lg p-7
+                border-t-4 border-green-500
+                hover:-translate-y-2
+                hover:shadow-2xl
+                transition duration-300">
+
+                <div class="text-4xl">
+                    🛣️
+                </div>
+
+
+                <h3 class="text-xl font-bold mt-4">
+
+                    Long Trip Offer
+
+                </h3>
+
+
+                <p class="text-gray-600 mt-2">
+
+                    Rent for 7+ days and get free insurance.
+
+                </p>
+
+
+                <span
+                    class="inline-block mt-4 bg-green-100
+                    text-green-800 px-4 py-2 rounded-full
+                    font-semibold">
+
+                    FREE INSURANCE
+
+                </span>
+
+            </article>
+
+
+            <!-- OFFER 3 -->
+
+            <article
+                class="bg-white rounded-2xl shadow-lg p-7
+                border-t-4 border-blue-500
+                hover:-translate-y-2
+                hover:shadow-2xl
+                transition duration-300">
+
+                <div class="text-4xl">
+                    ⭐
+                </div>
+
+
+                <h3 class="text-xl font-bold mt-4">
+
+                    First Ride Offer
+
+                </h3>
+
+
+                <p class="text-gray-600 mt-2">
+
+                    New users get ₹500 off on their first booking.
+
+                </p>
+
+
+                <span
+                    class="inline-block mt-4 bg-blue-100
+                    text-blue-800 px-4 py-2 rounded-full
+                    font-semibold">
+
+                    ₹500 OFF
+
+                </span>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!--  BOOKING SECTION  -->
+
+    <main>
+
+        <section class="max-w-5xl mx-auto px-6 pb-12">
+
+            <div
+                class="bg-white rounded-2xl shadow-xl
+                p-6 md:p-10">
+
+
+                <h2
+                    class="text-3xl font-bold text-center
+                    text-blue-700">
+
+                    Booking Details
+
+                </h2>
+
+
+                <p class="text-center text-gray-500 mt-2">
+
+                    Fill in the information below to book your car.
+
+                </p>
+
+
+                <!--SELECT CAR -->
+
+                <div class="mt-8">
+
+                    <label for="car"
+                        class="font-semibold block mb-2">
+
+                        Select Car 🚗
+
+                    </label>
+
+
+                    <select id="car"
+                        onchange="updateCar()"
+                        class="border border-gray-300
+                        p-3 rounded-lg w-full
+                        focus:ring-2 focus:ring-blue-500
+                        focus:outline-none">
+
+                        <option value="">
+                            -- Choose Your Car --
+                        </option>
+
+
+                        <!-- 15 CARS -->
+
+                        <option value="1800">
+                            Hyundai Creta - ₹1800/day
+                        </option>
+
+                        <option value="2200">
+                            Toyota Camry - ₹2200/day
+                        </option>
+
+                        <option value="1400">
+                            Volkswagen Polo - ₹1400/day
+                        </option>
+
+                        <option value="2800">
+                            Jeep Wrangler - ₹2800/day
+                        </option>
+
+                        <option value="4500">
+                            BMW 5 Series - ₹4500/day
+                        </option>
+
+                        <option value="4200">
+                            Audi A6 - ₹4200/day
+                        </option>
+
+                        <option value="1500">
+                            Honda City - ₹1500/day
+                        </option>
+
+                        <option value="1900">
+                            Kia Seltos - ₹1900/day
+                        </option>
+
+                        <option value="5000">
+                            Mercedes-Benz - ₹5000/day
+                        </option>
+
+                        <option value="3500">
+                            Ford Mustang - ₹3500/day
+                        </option>
+
+                        <option value="1600">
+                            Nissan Magnite - ₹1600/day
+                        </option>
+
+                        <option value="6000">
+                            Porsche 911 - ₹6000/day
+                        </option>
+
+                        <option value="1700">
+                            Skoda Slavia - ₹1700/day
+                        </option>
+
+                        <option value="5500">
+                            Range Rover - ₹5500/day
+                        </option>
+
+                        <option value="3800">
+                            Chevrolet Camaro - ₹3800/day
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- ================= SELECTED CAR ================= -->
+
+                <div id="selectedCarBox"
+                    class="hidden bg-green-100
+                    border border-green-300
+                    p-5 rounded-xl mt-5">
+
+                    <h3 class="font-bold text-green-800">
+
+                        Selected Car ✅
+
+                    </h3>
+
+
+                    <p id="selectedCar"
+                        class="text-green-700
+                        font-bold text-lg mt-1">
+
+                    </p>
+
+                </div>
+
+
+                <!-- RENTAL DAYS -->
+
+                <div class="mt-6">
+
+                    <label for="days"
+                        class="font-semibold block mb-2">
+
+                        Rental Days
+
+                    </label>
+
+
+                    <input
+                        type="number"
+                        id="days"
+                        value="1"
+                        min="1"
+                        class="border border-gray-300
+                        p-3 rounded-lg w-full
+                        focus:ring-2 focus:ring-blue-500
+                        focus:outline-none">
+
+                </div>
+
+
+                <!--  INSURANCE -->
+
+                <div class="mt-7">
+
+                    <h3 class="font-bold text-lg">
+
+                        Insurance Add-on
+
+                    </h3>
+
+
+                    <label
+                        class="flex items-center gap-3 mt-3">
+
+                        <input
+                            type="checkbox"
+                            id="insurance"
+                            class="w-5 h-5 accent-blue-600">
+
+                        <span>
+
+                            Full Insurance (+₹500/day)
+
+                        </span>
+
+                    </label>
+
+                </div>
+
+
+                <!--  DRIVER  -->
+
+                <div class="mt-7">
+
+                    <h3 class="font-bold text-lg">
+
+                        Extra Service
+
+                    </h3>
+
+
+                    <label
+                        class="flex items-center gap-3 mt-3">
+
+                        <input
+                            type="checkbox"
+                            id="driver"
+                            class="w-5 h-5 accent-blue-600">
+
+                        <span>
+
+                            Personal Driver (+₹800/day)
+
+                        </span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- CUSTOMER INFORMATION -->
+
+                <div class="mt-8">
+
+                    <h3 class="font-bold text-xl">
+
+                        Customer Information
+
+                    </h3>
+
+
+                    <!-- NAME -->
+
+                    <label
+                        for="customerName"
+                        class="block font-semibold
+                        mt-4 mb-2">
+
+                        Full Name
+
+                    </label>
+
+
+                    <input
+                        id="customerName"
+                        type="text"
+                        placeholder="Enter your name"
+                        class="border border-gray-300
+                        p-3 rounded-lg w-full
+                        focus:ring-2 focus:ring-blue-500
+                        focus:outline-none">
+
+
+                    <!-- EMAIL -->
+
+                    <label
+                        for="email"
+                        class="block font-semibold
+                        mt-4 mb-2">
+
+                        Email
+
+                    </label>
+
+
+                    <input
+                        id="email"
+                        type="email"
+                        placeholder="Enter your email"
+                        class="border border-gray-300
+                        p-3 rounded-lg w-full
+                        focus:ring-2 focus:ring-blue-500
+                        focus:outline-none">
+
+
+                    <!-- PHONE -->
+
+                    <label
+                        for="phone"
+                        class="block font-semibold
+                        mt-4 mb-2">
+
+                        Phone Number
+
+                    </label>
+
+
+                    <input
+                        id="phone"
+                        type="tel"
+                        placeholder="Enter 10-digit phone number"
+                        maxlength="10"
+                        class="border border-gray-300
+                        p-3 rounded-lg w-full
+                        focus:ring-2 focus:ring-blue-500
+                        focus:outline-none">
+
+                </div>
+
+
+                <!-- CALCULATE BUTTON -->
+
+                <button
+                    onclick="calculateBill()"
+                    class="bg-yellow-400
+                    hover:bg-yellow-300
+                    hover:scale-[1.02]
+                    transition duration-300
+                    text-black font-bold
+                    px-8 py-3 rounded-lg
+                    mt-8 w-full">
+
+                    Calculate Bill 💰
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!--  BILL SUMMARY  -->
+
+        <section id="bookingSummary"
+            class="hidden max-w-5xl mx-auto px-6 pb-12">
+
+            <div
+                class="bg-white shadow-xl
+                rounded-2xl p-6 md:p-10">
+
+                <h2
+                    class="text-3xl font-bold
+                    text-green-600">
+
+                    Booking Summary 📄
+
+                </h2>
+
+
+                <div id="bill" class="mt-6">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- THANK YOU -->
+
+        <section id="thankyou"
+            class="hidden max-w-3xl
+            mx-auto px-6 pb-10">
+
+            <div
+                class="bg-green-50
+                border border-green-200
+                rounded-2xl p-6 text-center">
+
+                <div class="text-5xl">
+                    ✅
+                </div>
+
+
+                <h2
+                    class="text-2xl font-bold
+                    text-green-700 mt-2">
+
+                    Booking Confirmed!
+
+                </h2>
+
+
+                <p class="text-gray-600 mt-2">
+
+                    Thank you for choosing
+                    Velora Rentals.
+
+                </p>
+
+
+                <p
+                    class="text-green-700
+                    font-semibold mt-2">
+
+                    Have a safe journey! 🚗
+
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER  -->
+
+    <footer
+        class="bg-gray-950 text-white
+        text-center p-8">
+
+        <h2
+            class="text-2xl font-bold
+            text-yellow-400">
+
+            Velora Rentals 🚗
+
+        </h2>
+
+
+        <p class="text-gray-400 mt-2">
+
+            Your Trusted Travel Partner
+
+        </p>
+
+
+        <p class="text-gray-600 text-sm mt-6">
+
+            © 2026 Velora Rentals.
+            All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+<script>
+
+    // 1. MOBILE MENU TOGGLE
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    menuBtn.addEventListener("click", function () {
+        mobileMenu.classList.toggle("hidden");
+    });
+
+
+    // 2. GLOBAL VARIABLES TO STORE SELECTED CAR INFO
+    let selectedCarName = "";
+    let selectedPrice = 0;
+
+
+    // 3. FUNCTION TO UPDATE CAR CHOICE WHEN DROPDOWN CHANGES
+    function updateCar() {
+        const carDropdown = document.getElementById("car");
+        const selectedOption = carDropdown.options[carDropdown.selectedIndex];
+
+        // If no car is selected
+        if (carDropdown.value === "") {
+            selectedCarName = "";
+            selectedPrice = 0;
+            document.getElementById("selectedCarBox").classList.add("hidden");
+            return;
+        }
+
+        // Get car name and price from chosen option
+        selectedCarName = selectedOption.text.split(" - ")[0];
+        selectedPrice = Number(carDropdown.value);
+
+        // Display selected car box
+        document.getElementById("selectedCar").textContent = selectedCarName + " — ₹" + selectedPrice + "/day";
+        document.getElementById("selectedCarBox").classList.remove("hidden");
+    }
+
+
+    // 4. MAIN FUNCTION TO CALCULATE AND DISPLAY BILL
+    function calculateBill() {
+
+        // Step A: Get all values from form inputs
+        const name = document.getElementById("customerName").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const days = Number(document.getElementById("days").value);
+        const isInsuranceChecked = document.getElementById("insurance").checked;
+        const isDriverChecked = document.getElementById("driver").checked;
+
+        // Step B: Basic Validation Checks
+        if (selectedCarName === "") {
+            alert("Please select a car first!");
+            return;
+        }
+
+        if (name === "") {
+            alert("Please enter your name.");
+            return;
+        }
+
+        if (email === "") {
+            alert("Please enter your email.");
+            return;
+        }
+
+        if (phone.length !== 10) {
+            alert("Please enter a valid 10-digit phone number.");
+            return;
+        }
+
+        if (days < 1) {
+            alert("Rental days must be at least 1.");
+            return;
+        }
+
+
+        // Step C: Calculate Basic Costs
+        const carCost = selectedPrice * days;
+
+        let insuranceCost = 0;
+        let driverCost = 0;
+        let discount = 0;
+        let offerMessage = "No special offer applied";
+
+        // Step D: Calculate Insurance Cost (+₹500/day)
+        if (isInsuranceChecked) {
+            if (days >= 7) {
+                insuranceCost = 0; // Free insurance for 7+ days
+                offerMessage = "Long Trip Offer - Free Insurance! 🎁";
+            } else {
+                insuranceCost = 500 * days;
+            }
+        }
+
+        // Step E: Calculate Personal Driver Cost (+₹800/day)
+        if (isDriverChecked) {
+            driverCost = 800 * days;
+        }
+
+        // Step F: Apply Discount Offer
+        if (days < 7) {
+            discount = 500; // First Ride Offer
+            offerMessage = "First Ride Offer - ₹500 OFF ⭐";
+        }
+
+        // Calculate Subtotal and Final Total
+        const subtotal = carCost + insuranceCost + driverCost;
+        
+        // Make sure discount doesn't make total negative
+        if (discount > subtotal) {
+            discount = subtotal;
+        }
+
+        const total = subtotal - discount;
+
+
+        // Step G: Generate Booking ID and Date
+        const bookingId = "VR" + Math.floor(100000 + Math.random() * 900000);
+        const todayDate = new Date().toLocaleDateString("en-IN");
+
+
+        // Step H: Format Insurance Display Text
+        let insuranceText = "₹" + insuranceCost;
+        if (isInsuranceChecked && days >= 7) {
+            insuranceText = "FREE 🎁";
+        } else if (!isInsuranceChecked) {
+            insuranceText = "Not Selected";
+        }
+
+
+        // Step I: Display Summary Box HTML
+        const billContainer = document.getElementById("bill");
+
+        billContainer.innerHTML = `
+            <div class="space-y-4">
+                <div class="grid md:grid-cols-2 gap-3 bg-gray-50 p-4 rounded-xl">
+                    <p><b>Booking ID:</b> ${bookingId}</p>
+                    <p><b>Date:</b> ${todayDate}</p>
+                    <p><b>Customer Name:</b> ${name}</p>
+                    <p><b>Email:</b> ${email}</p>
+                    <p><b>Phone:</b> ${phone}</p>
+                    <p><b>Selected Car:</b> ${selectedCarName}</p>
+                    <p><b>Rental Days:</b> ${days} Day(s)</p>
+                    <p><b>Rate per Day:</b> ₹${selectedPrice}</p>
+                </div>
+
+                <hr>
+
+                <div class="space-y-2">
+                    <p class="flex justify-between">
+                        <span>Car Base Rental Cost:</span>
+                        <b>₹${carCost}</b>
+                    </p>
+                    <p class="flex justify-between">
+                        <span>Full Insurance Cost:</span>
+                        <b class="text-green-600">${insuranceText}</b>
+                    </p>
+                    <p class="flex justify-between">
+                        <span>Personal Driver Cost:</span>
+                        <b>₹${driverCost}</b>
+                    </p>
+                    <p class="flex justify-between text-green-600">
+                        <span>Discount Applied:</span>
+                        <b>- ₹${discount}</b>
+                    </p>
+                </div>
+
+                <div class="bg-yellow-100 p-3 rounded-xl">
+                    <p class="font-semibold text-yellow-900">Offer Applied: ${offerMessage}</p>
+                </div>
+
+                <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 flex justify-between">
+                    <span class="font-semibold">Subtotal:</span>
+                    <b>₹${subtotal}</b>
+                </div>
+
+                <div class="border-t pt-4">
+                    <p class="text-3xl font-bold text-green-600">
+                        Total Amount: ₹${total}
+                    </p>
+                </div>
+
+                <button onclick="confirmBooking()" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-bold mt-4">
+                    Confirm Booking ✅
+                </button>
+            </div>
+        `;
+
+        // Unhide summary and scroll down smoothly
+        document.getElementById("bookingSummary").classList.remove("hidden");
+        document.getElementById("bookingSummary").scrollIntoView({ behavior: "smooth" });
+    }
+
+
+    // 5. FUNCTION TO CONFIRM BOOKING AND RESET FORM
+    function confirmBooking() {
+        // Show thank you section
+        document.getElementById("thankyou").classList.remove("hidden");
+        
+        // Hide summary section
+        document.getElementById("bookingSummary").classList.add("hidden");
+
+        // Reset all inputs
+        document.getElementById("car").value = "";
+        document.getElementById("days").value = "1";
+        document.getElementById("insurance").checked = false;
+        document.getElementById("driver").checked = false;
+        document.getElementById("customerName").value = "";
+        document.getElementById("email").value = "";
+        document.getElementById("phone").value = "";
+        document.getElementById("selectedCarBox").classList.add("hidden");
+
+        // Reset variables
+        selectedCarName = "";
+        selectedPrice = 0;
+
+        // Scroll to thank you message
+        document.getElementById("thankyou").scrollIntoView({ behavior: "smooth" });
+    }
+
+</script>
+
+</body>
+
+</html>
